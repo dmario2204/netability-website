@@ -7,6 +7,15 @@
     <description>Insights and updates on IT security, cloud and MAS compliance from Netability Singapore.</description>
     <language>en-sg</language>
     <item>
+      <title>Zero Networks extends microsegmentation to AI agents and models</title>
+      <link>https://www.netability.sg/posts/zero-networks-extends-microsegmentation-to-ai-agents-and-models.html</link>
+      <guid isPermaLink="true">https://www.netability.sg/posts/zero-networks-extends-microsegmentation-to-ai-agents-and-models.html</guid>
+      <pubDate>Mon, 14 Dec 2026 02:06:00 GMT</pubDate>
+      <description>Last month we wrote that AI agents now hold credentials, and that the controls any firm would insist on for a human administrator usually go unapplied to agents. Our advice was to give every agent its own identity, scope its access to the minimum it needs, and log what it does.</description>
+      <category>Partner news</category>
+      <enclosure url="https://www.netability.sg/images/news/post-zero-networks-ai-cover.png" type="image/png" length="0"/>
+    </item>
+    <item>
       <title>Compliant on paper is not the same as compliant</title>
       <link>https://www.netability.sg/posts/compliant-on-paper-is-not-the-same-as-compliant.html</link>
       <guid isPermaLink="true">https://www.netability.sg/posts/compliant-on-paper-is-not-the-same-as-compliant.html</guid>
